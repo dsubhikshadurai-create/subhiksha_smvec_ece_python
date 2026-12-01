@@ -1,0 +1,7 @@
+a=int(input("Enter a value:"))
+b=int(input("Enter b value:"))
+print("A in binary:",bin(a))
+print("B in binary:",bin(b))
+print("AND:",(a&b))
+print("OR:",(a|b))
+print("XOR:",(a^b))

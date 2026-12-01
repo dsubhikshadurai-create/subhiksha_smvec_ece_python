@@ -1,0 +1,11 @@
+a=12
+b=18
+bin(a)
+bin(b)
+print(a&b)
+print(a|b)
+print(a^b)
+print(a>>b)
+print(a<<b)
+print(~b)
+print(~a)
